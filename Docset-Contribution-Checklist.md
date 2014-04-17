@@ -1,6 +1,6 @@
 General requirements:
-- You'll maintain your docset and always update it to the latest stable version as soon as possible
-- You'll try to fix any issues/bugs that might be reported
+- You must maintain your docset and always update it to the latest stable version as soon as possible
+- You must try to fix any issues/bugs that might be reported
 
 Docset requirements:
 - The docset must not have any version included in its Info.plist or inside the docset file name
