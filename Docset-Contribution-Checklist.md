@@ -3,7 +3,9 @@ General requirements:
 - You must try to fix any issues/bugs that might be reported
 
 Docset requirements:
+- The docset name must be the same with the official API name (e.g. if you make a `PostgreSQL` docset, don't call it `psql`)
 - The docset must not have any version included in its Info.plist or inside the docset file name
+- The docset platform must not collide with any of the other docsets. If you're unsure about this, just submit your docset and I'll check
 - All pages must work offline. Online resources are ok only if there's absolutely no way to avoid them
 - The docset index must not contain entries with new lines in them or empty entries or broken paths
 - The docset must be useful to a wide audience. Don't contribute a docset that only you or your team will use
