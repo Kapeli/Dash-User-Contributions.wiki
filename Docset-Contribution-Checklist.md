@@ -14,7 +14,7 @@
 - Docset should have an [index page set](http://kapeli.com/docsets#settingindexpage)
 - Docset should have [JavaScript enabled](http://kapeli.com/docsets#enableJavascript) if it needs it
 - Docset should have [table of contents support](http://kapeli.com/dash_guide#tableOfContents) if it makes sense 
-    - Instructions for [adding table of contents to your custom docset(http://kapeli.com/docsets#tableofcontents)
+    - Instructions for [adding table of contents to your custom docset](http://kapeli.com/docsets#tableofcontents)
 - Docset should be optimised for display in Dash
     - This generally means that the pages should work properly when the browser width is small, preferably with no horizontal scrolling
     - Any sidebars the pages might have should be removed and replaced by table of contents support or general docset entries
