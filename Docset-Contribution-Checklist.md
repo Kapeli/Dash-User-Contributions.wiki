@@ -1,5 +1,5 @@
 # General requirements
-- You must maintain your docket! Always update it to the latest stable version as soon as possible
+- You must maintain your docset! Always update it to the latest stable version as soon as possible
 - You must try to fix any issues/bugs that might be reported
 
 # Docset requirements
