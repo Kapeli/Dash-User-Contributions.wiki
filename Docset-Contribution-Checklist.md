@@ -7,7 +7,7 @@
 - The docset must not include a version in its `Info.plist` or in the docset filename
 - All pages must work offline (online resources are okay _only_ if there's absolutely no way to avoid them)
 - The docset index must not contain entries with new lines in them or empty entries or broken paths
-- The docset must be useful to a wide audience (don't contribute a docset that only you or your team will use)
+- The docset must be for public use (i.e. don't contribute a docset that only you or your team will use)
 
 # Optional, but highly recommended
 - Docset should have an icon
